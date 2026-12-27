@@ -1,6 +1,6 @@
 {
-  "name": "GASアプリ",
-  "short_name": "GASアプリ",
+  "name": "Mrs.pandas食堂 オーダーシステム",
+  "short_name": "Mrs.pandas食堂 オーダーシステム",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
