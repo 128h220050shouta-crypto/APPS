@@ -1,0 +1,9 @@
+{
+  "name": "GASアプリ",
+  "short_name": "GASアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8"
+}
